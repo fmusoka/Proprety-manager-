@@ -1,0 +1,6 @@
+package com.example.myapplication
+
+object SupabaseConfig {
+    const val URL = "https://VOTRE_PROJET.supabase.co"
+    const val ANON_KEY = "VOTRE_CLE_ANON_OU_PUBLISHABLE"
+}

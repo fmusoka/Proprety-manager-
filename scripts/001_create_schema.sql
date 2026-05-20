@@ -1,0 +1,2 @@
+-- ⚠️ Exécutez plutôt : scripts/supabase_database.sql
+-- (fichier principal pour Supabase SQL Editor)

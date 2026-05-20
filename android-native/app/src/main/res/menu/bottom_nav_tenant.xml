@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tenant_housing"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Logement" />
+    <item
+        android:id="@+id/nav_tenant_payments"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Loyers" />
+    <item
+        android:id="@+id/nav_tenant_requests"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="Demandes" />
+</menu>

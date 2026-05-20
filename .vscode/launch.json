@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter (Android)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "${workspaceFolder}/flutter/kbs_building"
+    },
+    {
+      "name": "Flutter (Chrome)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "${workspaceFolder}/flutter/kbs_building",
+      "args": ["-d", "chrome"]
+    }
+  ]
+}
+

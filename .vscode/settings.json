@@ -1,0 +1,13 @@
+{
+  // Flutter / Android SDK paths (Windows)
+  // IMPORTANT: androidSdkPath doit pointer vers le VRAI dossier Android SDK (ex: ...\\AppData\\Local\\Android\\Sdk)
+  "dart.flutterSdkPath": "",
+  "dart.androidSdkPath": "C:\\Users\\Lenovo\\AppData\\Local\\Android\\Sdk",
+  "dart.sdkPath": "",
+
+  "dart.previewFlutterUiGuides": true,
+  "dart.previewFlutterUiGuidesCustomTracking": true,
+  "dart.showInspectorNotificationsForWidgetErrors": true,
+  "editor.formatOnSave": true
+}
+
